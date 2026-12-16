@@ -4,8 +4,6 @@
 
 **Synthetic data only. No PHI, by design.**
 
-Live demo: https://traumatrackerv2.netlify.app (canned mode runs with no keys).
-
 ## What it does
 
 From a live — or replayed, or injected — trauma-bay transcript, specialized agents **decide and produce**, they don't just display:
